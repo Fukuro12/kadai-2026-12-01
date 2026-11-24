@@ -26,6 +26,10 @@ nav a {
   font-weight: bold;
 }
 
+nav a:hover {
+  text-decoration: underline;
+}
+
 h3{
     color:brown; 
 }
