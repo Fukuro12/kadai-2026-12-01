@@ -1,18 +1,31 @@
 ### 使ったコマンド
+基本的なコマンド  
 git add .   
 git commit  
 git status  
 git show  
 
+ブランチ関連  
 git branch -c ブランチ名  
 git switch main  
 git merge ブランチ名  
 
+タグ付け  
 git tag -a v1.0 -m "最初の完成版"  
 git tag  
 
 git log --oneline --graph --all  
+(グラフの状況を確認)
 
+git hub送信関連のコマンド  
+git remote add origin URL.git  
+git remote -v  
+git push -u origin main  
+(-uをつけると次回から git push だけで良くなる)  
+git push origin --all
+(全てのブランチを送る)
+git push origin --tags  
+(タグを送る)  
 
 
 
@@ -29,3 +42,7 @@ git commitコマンドからのテキストエディタでコメント入力し�
 
 
 マークダウン形式で改行させたい場合は末尾にスペースを二つ入れる
+
+
+git hubに反映させるコマンド
+git pus
